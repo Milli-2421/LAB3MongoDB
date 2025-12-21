@@ -61,7 +61,7 @@ namespace LAB3MongoDB.Menus
             string title = Console.ReadLine();
             Console.WriteLine("Language:");
             string language = Console.ReadLine();
-            Console.WriteLine("Price (decimal):");
+            Console.WriteLine("Price:");
             decimal price = decimal.Parse(Console.ReadLine());
             Console.WriteLine("Publish Date (yyyy-MM-dd):");
             DateTime publishDate = DateTime.Parse(Console.ReadLine());
